@@ -1,0 +1,188 @@
+Weights {
+  '.page-title': {
+    family: 'Inter, sans-serif',
+    size: '36px',
+    weight: '700',
+    line: '44px'
+  },
+  '.nav-item': {
+    family: 'Inter, sans-serif',
+    size: '14px',
+    weight: '500',
+    line: 'normal'
+  },
+  '.metric-heading': {
+    family: 'Inter, sans-serif',
+    size: '11px',
+    weight: '600',
+    line: '14px'
+  },
+  '.icon-card-labels>div:first-child': {
+    family: 'Inter, sans-serif',
+    size: '14px',
+    weight: '500',
+    line: '20px'
+  },
+  '.brand-name': {
+    family: 'Eden, sans-serif',
+    size: '16px',
+    weight: '500',
+    line: '24px'
+  }
+}
+Typography { font: '', variation: 'normal', optical: 'none' }
+Loaded 28 cards
+Layout {
+  '.sidebar': {
+    x: 0,
+    y: 0,
+    width: 233,
+    height: 998,
+    font: 'Inter, sans-serif',
+    bg: 'rgb(30, 30, 30)',
+    radius: '0px',
+    columns: 'none'
+  },
+  '.topbar': {
+    x: 233,
+    y: 0,
+    width: 1047,
+    height: 72,
+    font: 'Inter, sans-serif',
+    bg: 'rgb(255, 255, 255)',
+    radius: '0px',
+    columns: 'none'
+  },
+  '.library-heading': {
+    x: 233,
+    y: 72,
+    width: 1047,
+    height: 104,
+    font: 'Inter, sans-serif',
+    bg: 'rgba(0, 0, 0, 0)',
+    radius: '0px',
+    columns: 'none'
+  },
+  '.library-metrics': {
+    x: 253,
+    y: 176,
+    width: 1007,
+    height: 124,
+    font: 'Inter, sans-serif',
+    bg: 'rgba(0, 0, 0, 0)',
+    radius: '0px',
+    columns: '242.75px 242.75px 242.75px 242.75px'
+  },
+  '.catalog-controls': {
+    x: 253,
+    y: 320,
+    width: 1007,
+    height: 56,
+    font: 'Inter, sans-serif',
+    bg: 'rgba(0, 0, 0, 0)',
+    radius: '0px',
+    columns: 'none'
+  },
+  '.icon-catalog': {
+    x: 253,
+    y: 396,
+    width: 1007,
+    height: 845,
+    font: 'Inter, sans-serif',
+    bg: 'rgb(244, 246, 255)',
+    radius: '14px',
+    columns: '166.328px 166.328px 166.328px 166.344px 166.328px 166.328px'
+  },
+  '.icon-card': {
+    x: 255,
+    y: 398,
+    width: 166.328125,
+    height: 161,
+    font: 'Inter, sans-serif',
+    bg: 'rgb(255, 255, 255)',
+    radius: '12px',
+    columns: 'none'
+  }
+}
+PASS search filters 28 → 1
+Selection 1 icon selected
+Select all
+Deselect all
+Copy 1 →
+✕
+PASS copy/delete selection toggles
+Import gate chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+icon-pie-chart-filled
+username
+VI
+CI
+test-search-car
+username
+VI
+CI
+📦
+Import TTF
+Importing a TTF file will add glyphs to your library. Admin approval required.
+👁
+Cancel
+Confirm
+PASS ZIP export Cars24 28 icons.zip 7203 bytes
+PASS discrepancies filter 28
+Responsive 320 { width: 320, scroll: 320, max: 320 }
+Responsive 375 { width: 375, scroll: 375, max: 375 }
+Responsive 414 { width: 414, scroll: 414, max: 414 }
+Responsive 768 { width: 768, scroll: 768, max: 768 }
+PAGE ERRORS []
+
+PASS production files: 23 of 23 match workspace SHA-256 hashes

@@ -1,0 +1,8 @@
+PASS Library uses total icon and opens original tab
+PASS Upload uses import icon and opens original tab
+PASS Audit Log uses audit icon and opens original tab
+PASS Backups uses archive icon and opens original tab
+PASS Settings uses settings icon and opens original tab
+PASS library fixture unchanged: 28 icons
+PAGE ERRORS []
+PASS deployed HTML, sidebar CSS and new icons match local files

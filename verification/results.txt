@@ -1,0 +1,11 @@
+PASS search filters 28 → 1
+PASS copy/delete selection toggles, including keyboard selection
+PASS Import TTF opens existing admin approval dialog
+PASS ZIP export Cars24 28 icons.zip 7203 bytes
+PASS exported TTF: valid sfnt, 32 glyphs
+PASS discrepancies filter 28
+Responsive 320 { width: 320, scroll: 320, max: 320 }
+Responsive 375 { width: 375, scroll: 375, max: 375 }
+Responsive 414 { width: 414, scroll: 414, max: 414 }
+Responsive 768 { width: 768, scroll: 768, max: 768 }
+PAGE ERRORS []

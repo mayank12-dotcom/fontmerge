@@ -1,0 +1,12 @@
+.git
+.maverick
+.hallmark
+data
+migration
+verification
+scripts
+tests
+test
+README.md
+*.log
+.env*

@@ -1,0 +1,10 @@
+Production deployment dpl_ARdtjQLkVKHfeFWD3NTJd5KLo1Xx
+PASS previous and normal-account logins rejected
+PASS incorrect admin password rejected
+PASS requested admin login opens library
+PASS all five navigation screens and library fixture retained
+PASS copy and delete selection available
+PASS admin password authorizes import picker
+PASS actual font ZIP exported
+PASS admin session survives reload
+PAGE ERRORS []
