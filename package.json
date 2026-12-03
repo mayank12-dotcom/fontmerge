@@ -1,0 +1,11 @@
+{
+  "name": "fontmerge",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test test/*.test.cjs",
+    "dev": "node scripts/dev-server.cjs"
+  },
+  "engines": {"node": "24.x"}
+}

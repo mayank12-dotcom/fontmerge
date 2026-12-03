@@ -4,7 +4,9 @@
 data
 migration
 verification
-scripts
+scripts/dev-server.cjs
+scripts/export-supabase.cjs
+scripts/verify-migration.cjs
 tests
 test
 README.md
