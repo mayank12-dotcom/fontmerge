@@ -52,10 +52,12 @@ Git history contains previous storage revisions. To restore a library, review a 
 
 The export utility in `scripts/export-supabase.cjs` is a one-time migration tool. It reads Supabase configuration from a supplied copy of the old HTML file. Supabase is not used by the new website runtime.
 
+The production website is hosted by the `fontmerge` project in the `mayank12-4351` Vercel workspace. Supabase remains an untouched rollback copy and is not used by the new runtime.
+
 ## Checks
 
 Run `npm test` for authentication, storage, conflict, and large-transfer checks. Run `node scripts/verify-migration.cjs main` to compare canonical records against the export manifest and GitHub blob hashes.
 
-`verification/github-migration.cjs` exercises the real website using credentials supplied on stdin. Its optional upload test writes to the preview data branch. Preview verification covered all visible libraries, the retained Team BHP records, a large backup, a reversible GitHub write/read/delete, stale-write rejection, SVG upload persistence, font ZIP export, and sign-out. Test changes were removed before the production migration.
+The browser verification scripts use Codex’s local Playwright and Chrome runtime. `verification/github-migration.cjs` exercises the real website using credentials supplied on stdin. Its optional upload test writes to the preview data branch. Preview verification covered all visible libraries, the retained Team BHP records, a large backup, a reversible GitHub write/read/delete, stale-write rejection, SVG upload persistence, font ZIP export, and sign-out. Test changes were removed before the production migration.
 
 Vercel skips builds when commits change only storage data or migration records. Application-source changes build the website into `public/`; `data/` and server source are excluded from that static output.

@@ -1,0 +1,20 @@
+Production: https://c24-fontmerge.vercel.app/
+Deployment: dpl_6nHyUjbfZwQ1V4iCbW4BiMsd2cKk
+PASS unsigned storage access rejected
+PASS server-authenticated login and Cars24 925 icons
+PASS library carsinfo:925 icons
+PASS library vehicleinfo:925 icons
+PASS library cars24:925 icons
+PASS five navigation screens
+PASS two legacy Team BHP icons retained in storage
+PASS large backup round trip:14983394 bytes
+PASS actual GitHub write/read/delete and stale-write rejection
+PASS actual font ZIP export:Cars24 925 icons.zip
+PASS no Supabase requests; PAGE ERRORS []
+PASS sign-out ends session
+PASS legacy browser login flag cannot bypass server authentication
+PASS incorrect admin approval rejected
+PASS server-approved TTF import opens file picker
+PASS 26 deployed static files match local SHA-256 hashes
+PASS data, server source and migration manifest paths return HTTP404
+PASS all105 canonical GitHub records match source manifest
