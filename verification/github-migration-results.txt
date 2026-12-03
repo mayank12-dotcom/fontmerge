@@ -1,0 +1,15 @@
+Preview dpl_BdqhhtkkQNBUBCxcUDyqHgyKE1VD
+PASS unsigned storage access rejected
+PASS server-authenticated login and Cars24 925 icons
+PASS library carsinfo: 925 icons
+PASS library vehicleinfo: 925 icons
+PASS library cars24: 925 icons
+PASS five navigation screens
+PASS two legacy Team BHP icons retained in storage
+PASS large backup round trip:14983394 bytes
+PASS actual GitHub write/read/delete and stale-write rejection
+PASS actual font ZIP export:Cars24 925 icons.zip
+PASS SVG upload persisted to GitHub and survives reload (preview only)
+PASS no Supabase requests; PAGE ERRORS []
+PASS sign-out ends session
+PASS test data removed; all105 source records restored exactly

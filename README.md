@@ -29,12 +29,12 @@ The storage API accepts application keys and values. It cannot write arbitrary r
 
 ## Vercel environment
 
-Set these variables for Production and Preview in the existing Vercel project:
+Set these variables for Production and Preview in the `fontmerge` Vercel project in the `mayank12-4351` workspace:
 
 | Variable | Value |
 | --- | --- |
 | `GH_STORAGE_REPO` | `mayank12-dotcom/fontmerge` |
-| `GH_STORAGE_BRANCH` | `main` |
+| `GH_STORAGE_BRANCH` | `main` in Production; `codex/github-storage-migration` in Preview |
 | `GH_STORAGE_TOKEN` | Fine-grained token limited to this repository, Contents: Read and write |
 | `ADMIN_EMAIL` | Admin sign-in email |
 | `ADMIN_PASSWORD_HASH` | Server scrypt hash; no plaintext password |
@@ -51,3 +51,11 @@ Keep credentials in Vercel environment variables. Rotate the repository token be
 Git history contains previous storage revisions. To restore a library, review a previous commit and restore the relevant key documents in a new commit. Keep each library's chunk-count record consistent with its icon chunks, metadata, backups, and log index. Avoid force-pushing over newer saves.
 
 The export utility in `scripts/export-supabase.cjs` is a one-time migration tool. It reads Supabase configuration from a supplied copy of the old HTML file. Supabase is not used by the new website runtime.
+
+## Checks
+
+Run `npm test` for authentication, storage, conflict, and large-transfer checks. Run `node scripts/verify-migration.cjs main` to compare canonical records against the export manifest and GitHub blob hashes.
+
+`verification/github-migration.cjs` exercises the real website using credentials supplied on stdin. Its optional upload test writes to the preview data branch. Preview verification covered all visible libraries, the retained Team BHP records, a large backup, a reversible GitHub write/read/delete, stale-write rejection, SVG upload persistence, font ZIP export, and sign-out. Test changes were removed before the production migration.
+
+Vercel skips builds when commits change only storage data or migration records. Application-source changes build the website into `public/`; `data/` and server source are excluded from that static output.
