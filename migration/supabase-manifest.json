@@ -1,0 +1,904 @@
+{
+  "startedAt": "2026-12-03T08:46:05.844Z",
+  "completedAt": "2026-12-03T08:46:22.370Z",
+  "sourceTable": "fontforge_storage",
+  "rowCount": 105,
+  "rawValueBytes": 63709658,
+  "canonicalBytes": 64638848,
+  "maxValueBytes": 15138697,
+  "maxCanonicalBytes": 15353421,
+  "valueTypes": [
+    "string"
+  ],
+  "companiesRowPresent": false,
+  "libraries": [
+    {
+      "id": "cars24",
+      "chunkCount": 19,
+      "chunkIconCount": 925,
+      "legacyIconCount": 0,
+      "activeIconCount": 925,
+      "missingChunks": [],
+      "backups": 5,
+      "backupIconReferences": 4625,
+      "auditEntries": 2
+    },
+    {
+      "id": "carsinfo",
+      "chunkCount": 19,
+      "chunkIconCount": 925,
+      "legacyIconCount": 0,
+      "activeIconCount": 925,
+      "missingChunks": [],
+      "backups": 5,
+      "backupIconReferences": 4617,
+      "auditEntries": 1
+    },
+    {
+      "id": "team-bhp",
+      "chunkCount": 1,
+      "chunkIconCount": 2,
+      "legacyIconCount": 0,
+      "activeIconCount": 2,
+      "missingChunks": [],
+      "backups": 1,
+      "backupIconReferences": 0,
+      "auditEntries": 1
+    },
+    {
+      "id": "vehicleinfo",
+      "chunkCount": 19,
+      "chunkIconCount": 925,
+      "legacyIconCount": 0,
+      "activeIconCount": 925,
+      "missingChunks": [],
+      "backups": 5,
+      "backupIconReferences": 4613,
+      "auditEntries": 2
+    }
+  ],
+  "stableSecondRead": true,
+  "exportSha256": "762dbbb0eea01ef96449144e4d2f32b013abc7c8457f7c50d51c93981d4c0aff",
+  "entries": [
+    {
+      "key": "cars24:backups",
+      "path": "data/kv/Y2FyczI0OmJhY2t1cHM.json",
+      "bytes": 15200757,
+      "sha256": "3241382c8c10e50c374e153d88d5f8aa21b49b4dc956645aa7d40883823a3846",
+      "valueSha256": "a8de8e315d79671ba61505dee9386c28d2a8ea332fbad7a238b8a31b46790eac",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_0",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzA.json",
+      "bytes": 214618,
+      "sha256": "bb33d1b8307dd7025e0f1409fada8b98fbc5d6176d656db6e9da1734ab58f29d",
+      "valueSha256": "a3d2c2c0b7218c7031cffbd20e8413b1af75d57f17afa4c8f38dd06e4b2e6d9d",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_1",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzE.json",
+      "bytes": 147331,
+      "sha256": "24439edbcaf94343376077da542e8c2bcff60c26d251a637699c21bb9567ee30",
+      "valueSha256": "fd5fe9854e1daabaafe5711e87e5c63395a99f26d0cd7647c1f6a8d62dcc4b0a",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_10",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzEw.json",
+      "bytes": 151459,
+      "sha256": "9b3984eb36b7ef66484b58f6fcc87c89ce5ca892971b9b1acb1fabc3f56e6419",
+      "valueSha256": "4ad7ff522547d64497d577977209c33bb600b9033dc49f04ca4d61af760256b4",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_11",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzEx.json",
+      "bytes": 138245,
+      "sha256": "0ae55618d4328c760e3c3abb552381d16e762f3edbf8b20a62fd323ea6bf9715",
+      "valueSha256": "c7c060f8399dfca1cc1d7337df0eb0b3dee0d1797652ffb7f15be62892b997ae",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_12",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzEy.json",
+      "bytes": 155227,
+      "sha256": "c2917ad35bcf716efcc22f922f57417cbb99a8fe6f59c06d60e18ea58a2665a7",
+      "valueSha256": "d35a732cbb6815bad7aa5bb19cc53c23c4f6b24c7b8e60e4d8d24e3a766050b3",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_13",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzEz.json",
+      "bytes": 150819,
+      "sha256": "448f7865c4fedf2c8c8c2381950b8db827e63c5082e1cf378b730f746ca46ea3",
+      "valueSha256": "52b9c0483bc4b024dea2229f9e7289ad58b426984f19b0ad0d1dbdfb9c8493a7",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_14",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzE0.json",
+      "bytes": 224548,
+      "sha256": "bf67adefd6ce63ff17cbf1baf6105cca42bdc00f14aa0c3d83f5b093bc39fe99",
+      "valueSha256": "7bbb6fe8ec4bd32b0097d20ac654ae923bda9069582791b1b301d99d30946529",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_15",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzE1.json",
+      "bytes": 283624,
+      "sha256": "d7980034300dba813c80d3947df6cc1aa54efea01f0940309b91cfc7ace5fb35",
+      "valueSha256": "9dd6dff60975ce7b17a24b9b7c1a44b415c78aecc21650f505ec13210940df43",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_16",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzE2.json",
+      "bytes": 110153,
+      "sha256": "8176b1003552ca16399bd4958c9a8dd018b66d41d3f16e6b1bf9cb184f178cc8",
+      "valueSha256": "aa9c7f0b38177e6bd0e1cfa0d7c45267a5ee0e25361ca36de00c273da3431287",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_17",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzE3.json",
+      "bytes": 124250,
+      "sha256": "8e73d67a5332ba64c817dd9f85680a22559832e9396171b8450a6353ebc7c8ad",
+      "valueSha256": "b6b9cf03cbd8ea54d93fc7cec868e944ab5643bc650a5d40adf3204adf6f3502",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_18",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzE4.json",
+      "bytes": 60372,
+      "sha256": "ef45892f3d5a0eab687c651c453a74804cd10f8ed5de07657e13a174f0153cf7",
+      "valueSha256": "d1855dd4b2b5482d096a22118cc039ad61617b57fe7bd3a3f4dd500afa2c59dc",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_2",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzI.json",
+      "bytes": 184388,
+      "sha256": "9aa23b097564041f9829d0d6ff2a0394193485f8543b82e1b2e9cd1e7badf2c4",
+      "valueSha256": "5d914497c59b58c80d5414ad2bcceace606fbd3237960bbd099b79bfd092d1c3",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_3",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzM.json",
+      "bytes": 149522,
+      "sha256": "308c02feec411f4465ddf5601c17e3ef088e1f1e4c858f0fcc10b06675a8244e",
+      "valueSha256": "0a9a88f475167b442df4f7ea60435c89f899d80f270513b8dc98e94880828d27",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_4",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzQ.json",
+      "bytes": 147948,
+      "sha256": "596fde308f30ba1a961f91907caa2d9261b2bc5cd840f7ebf42d18f544408111",
+      "valueSha256": "b3d0d7a725325fbe61db68e6a3940be539624de2713fde78556dbb8370ea2473",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_5",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzU.json",
+      "bytes": 140290,
+      "sha256": "e1a54f144c34b8d24698a821682e4a7c1d5a4eac4604c758928c1790503ef4df",
+      "valueSha256": "ef4764db2181ea531cd7e79c71ba0ea5787e7149dd904a2abe3e9533e836c915",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_6",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzY.json",
+      "bytes": 218824,
+      "sha256": "8239eb48cfc19ea17e74c73e496a67773c0564c467029b1f640fd8dbb2b26a56",
+      "valueSha256": "0588799c6cf0ca92610e8cb3584f86ca1f83267962a6110c633cec99fb599b44",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_7",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzc.json",
+      "bytes": 151788,
+      "sha256": "118a52a518c0b1dbf0cf3b35480471ee7d46d250038c2066ef711b12d53404a6",
+      "valueSha256": "13b361461298165d55082556b8a693d5447473b2878467dcae12db05d1f945b3",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_8",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzg.json",
+      "bytes": 116078,
+      "sha256": "75bc820f7719ae870ac0160cc8b36630a31226c5858adcbdc85c313288a90d23",
+      "valueSha256": "aa18f6d201eb219e46fe0cfe3ce7d746485e1bdc4094527503165d943353cd65",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunk_9",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rXzk.json",
+      "bytes": 170568,
+      "sha256": "0696b1f163486792124841d6f232b535c1ab0f61f9f0abcdf191248429885465",
+      "valueSha256": "51e5ed17bc708288ec5893764d68bbc1f3d32ef1ac60ef6a8b90d38a5fb3ec25",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_chunkcount",
+      "path": "data/kv/Y2FyczI0OmZmX2NodW5rY291bnQ.json",
+      "bytes": 44,
+      "sha256": "60e6e7e426fb6e383ffd81c079109406df24897e11d21c767777c382a542679a",
+      "valueSha256": "49f65dc5d4333e3ed1ba4c9bbea03134a985509541efa8a4955542d50dea45f0",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:ff_icons",
+      "path": "data/kv/Y2FyczI0OmZmX2ljb25z.json",
+      "bytes": 237782,
+      "sha256": "7cc8ab290d53061c04ba393f8a14a2cc9d5ef7f0e8c22c22ff9bb03730a6b9f0",
+      "valueSha256": "bfcce2577603ed60155a0f649f4a92dc2a1ded047373219e1c6234ba9ce3d6d0",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:log:log-1784196762454",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc4NDE5Njc2MjQ1NA.json",
+      "bytes": 2906956,
+      "sha256": "27c38e954c7cb350c6eee0e7eb424212d932c9ab6e1cf875d11f7586b2846eda",
+      "valueSha256": "dc2c51cb393312102244dfc65d4e66138570f15ba085d42816ab5b0c7df1bf76",
+      "updatedAt": "2026-07-16T10:12:42.726+00:00"
+    },
+    {
+      "key": "cars24:log:log-1788336775471",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc4ODMzNjc3NTQ3MQ.json",
+      "bytes": 2781,
+      "sha256": "1eff3e6a30899466f651f41a0334584c0d3d35862f20b9392f5cef0bd1bdee0b",
+      "valueSha256": "f7a82b024c819c06d1151c9485f363da70067e10917cb97856f1670d685216f7",
+      "updatedAt": "2026-09-02T08:12:56.311+00:00"
+    },
+    {
+      "key": "cars24:log:log-1788336799600",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc4ODMzNjc5OTYwMA.json",
+      "bytes": 3292,
+      "sha256": "9ccf3229f3116a07c219e307bd5d9df3a036e348e724881a3b07f8df9a627179",
+      "valueSha256": "53569e53ec6063a2e23ef35f690b12eb16e4d2bc649814982652468b4209f2f5",
+      "updatedAt": "2026-09-02T08:13:20.024+00:00"
+    },
+    {
+      "key": "cars24:log:log-1788336827150",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc4ODMzNjgyNzE1MA.json",
+      "bytes": 3285,
+      "sha256": "4c94a17d616f3a8e7e677aea79f25814467151dc31171c2138f9c4994fb277cf",
+      "valueSha256": "32010d4aef6ad95fe76ca1b7a1439a9f87f6c2d198d7f7ed889f9fd72fa97275",
+      "updatedAt": "2026-09-02T08:13:47.503+00:00"
+    },
+    {
+      "key": "cars24:log:log-1788336900155",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc4ODMzNjkwMDE1NQ.json",
+      "bytes": 2093,
+      "sha256": "354cfd428a5113dc19ac75cf871e7b3e44c2bdea1a5f8cf828667b5b16a5dbc3",
+      "valueSha256": "52b6eb41d4e7ec0774ccdc210a405860ed56275384ab11cd917537d3cc9cf391",
+      "updatedAt": "2026-09-02T08:15:00.371+00:00"
+    },
+    {
+      "key": "cars24:log:log-1788337043101",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc4ODMzNzA0MzEwMQ.json",
+      "bytes": 1643,
+      "sha256": "95e8c0683932bce42d3af0046960b5daa9647f33c9e2c98a6df57f86956e4b04",
+      "valueSha256": "0d9aa1b63f572f274b0b056ed62a330a4421a2e4fcdc8a256d55992360664075",
+      "updatedAt": "2026-09-02T08:17:23.305+00:00"
+    },
+    {
+      "key": "cars24:log:log-1788337066007",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc4ODMzNzA2NjAwNw.json",
+      "bytes": 1474,
+      "sha256": "cc258c11b9a2a36d6d822873346c9f36e1d1f8bd14e4e65b6a724aa29847b6d5",
+      "valueSha256": "c82cb92c93b5a212cb4b0b7d4f5178439ee1ff21bca638827a93cc05afb76331",
+      "updatedAt": "2026-09-02T08:17:46.304+00:00"
+    },
+    {
+      "key": "cars24:log:log-1788337179680",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc4ODMzNzE3OTY4MA.json",
+      "bytes": 1456,
+      "sha256": "144fa37895ff7a661e88c82eeecaa1f098e063b10b3ba59b81ca61c42b6bc158",
+      "valueSha256": "1f82ba1ed3e0bf41508475a96c5e28ed8abd5c78482a861b0316019d674b4ab1",
+      "updatedAt": "2026-09-02T08:19:39.847+00:00"
+    },
+    {
+      "key": "cars24:log:log-1788337358028",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc4ODMzNzM1ODAyOA.json",
+      "bytes": 1468,
+      "sha256": "2bb12ecc7f5de5a4a298644e9ecb70afdd9b92b211ea0a10bab8a0030a699f06",
+      "valueSha256": "b8b4ff18900f728d3761c534d477ede40044f704c3af17eebed51dae0f9cae29",
+      "updatedAt": "2026-09-02T08:22:39.36+00:00"
+    },
+    {
+      "key": "cars24:log:log-1788345009655",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc4ODM0NTAwOTY1NQ.json",
+      "bytes": 2672,
+      "sha256": "5b7aed1d1c508b259542d1646c9241344be5a1a178e0c39a565a7d12fbd6d4ab",
+      "valueSha256": "636838447464d3311ea6de6990178f07c74c2a5fc3e74c360a96b6ce4ea21bdf",
+      "updatedAt": "2026-09-02T10:30:10.422+00:00"
+    },
+    {
+      "key": "cars24:log:log-1791185470670",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc5MTE4NTQ3MDY3MA.json",
+      "bytes": 21162,
+      "sha256": "1c757510d91b051d013b0732d05c34ae9bbc676a040e6b19c9caa3d1727f96fa",
+      "valueSha256": "033d5bcfb8c2cb78398d97d547d2ef812636c81afcecda6d642e4e5c39f38ad7",
+      "updatedAt": "2026-10-05T07:31:11.035+00:00"
+    },
+    {
+      "key": "cars24:log:log-1791186697501",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc5MTE4NjY5NzUwMQ.json",
+      "bytes": 5372,
+      "sha256": "f135796ee78eb8c6782b13a9183715e27468fa962aaad2cfae6fe5a3a3ded0ed",
+      "valueSha256": "4b90e189d55563950bc9c3f923042a0f10310d171147fda6cab9f4fee5f009a3",
+      "updatedAt": "2026-10-05T07:51:37.86+00:00"
+    },
+    {
+      "key": "cars24:log:log-1791186804826",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc5MTE4NjgwNDgyNg.json",
+      "bytes": 1000,
+      "sha256": "e83fa57c6bdedae469c0bd490c129481495881bb6987c710c14b61ed1d0e519d",
+      "valueSha256": "73dc93a1dffe3e07eccdb010cdf416a6d54e4117c26cb86750fa056fa4dafe29",
+      "updatedAt": "2026-10-05T07:53:25.38+00:00"
+    },
+    {
+      "key": "cars24:log:log-1791186815425",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc5MTE4NjgxNTQyNQ.json",
+      "bytes": 1000,
+      "sha256": "f48383eed7b9be82efac6f79a9d576e5c178c71ce46d2284eebac43103f32b71",
+      "valueSha256": "d3749301549d8f6aa1062b8c6e950fb0416cb2aca62d90fcf3039a32a2940244",
+      "updatedAt": "2026-10-05T07:53:35.941+00:00"
+    },
+    {
+      "key": "cars24:log:log-1791372309675",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc5MTM3MjMwOTY3NQ.json",
+      "bytes": 1659,
+      "sha256": "0b43e4e678c0a01c0443047cd192a8b1e7ed034e719c615b300b5534e52792f2",
+      "valueSha256": "ae10933caf286662218b7322667dd5000e508e9af33027a196189aad336863cd",
+      "updatedAt": "2026-10-07T11:25:10.078+00:00"
+    },
+    {
+      "key": "cars24:log:log-1791372398879",
+      "path": "data/kv/Y2FyczI0OmxvZzpsb2ctMTc5MTM3MjM5ODg3OQ.json",
+      "bytes": 999,
+      "sha256": "b3189b8a0a287276716d069ca60875be2f5118d895a5ea66da32bf5801736b41",
+      "valueSha256": "552bca4b93d26990384a6b47c449ac2b7543a9b152ed743033c0bb80301c37ed",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "cars24:logs-index",
+      "path": "data/kv/Y2FyczI0OmxvZ3MtaW5kZXg.json",
+      "bytes": 282,
+      "sha256": "254258647f0c078195276db1287e3c05af3fab44b3ae3a3e04e27fa45f5ef226",
+      "valueSha256": "f723c9ae238d45bb769ba582e3af4a0f480133ff192ef6c77992e194b811ff15",
+      "updatedAt": "2026-10-07T11:26:39.114+00:00"
+    },
+    {
+      "key": "carsinfo:backups",
+      "path": "data/kv/Y2Fyc2luZm86YmFja3Vwcw.json",
+      "bytes": 15353421,
+      "sha256": "18e9ca5002f91b95f4ab55f256f50353d53e1099bb7ee5d93dc2f89991704197",
+      "valueSha256": "3b938563a9943dd5f89d2ae534d2dbbc15945b9f37295d57483351b2cfd8376b",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_0",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMA.json",
+      "bytes": 183386,
+      "sha256": "ba017579437dd4d5538896ee2ab2c66cf5a6a06e1f9731305be2ebbcd93e29c7",
+      "valueSha256": "c775d4ee6c19bfbeb15e12478519fcf3a04560aed577ba6360abfb24224a7b8a",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_1",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMQ.json",
+      "bytes": 193767,
+      "sha256": "ff0cffeb2d866aaaf0140d34a5b9ef6d99798f8d0cf70c8f976059d26a442618",
+      "valueSha256": "0650ae4cb8fb36b399d2998860329c7d6736e0a0347865c3934adafcec314244",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_10",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMTA.json",
+      "bytes": 150138,
+      "sha256": "f9e23891a68fbd0cc2b280073429a870f2272429121d112385fa1c4e2b21caff",
+      "valueSha256": "134b2b5686fe2639fcf937be76c3741b8ea00d72eae74d106b45c0bf16e5a44d",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_11",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMTE.json",
+      "bytes": 155673,
+      "sha256": "f20144260c98af6a355c38172fb6b1c1cee1f7d6ec4f3a3477348047cfc5c33f",
+      "valueSha256": "18264ae8cc574b9791f0c6a6df9616e003a68083cac405f85c442c2f4fdc13f1",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_12",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMTI.json",
+      "bytes": 169415,
+      "sha256": "4ec2d7c9326eb844baa4576b8692d863c765848474db9a4e85d5513d2be07a6e",
+      "valueSha256": "f7d00948b0fd91e2a5b1b8cdb8500a6e1b959eb5e0ad698839dd2c22c4f152ce",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_13",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMTM.json",
+      "bytes": 142206,
+      "sha256": "be964e4f7cb8f3d0835f0322fb6fa5d7438993308bd90bed2f0dda145df18958",
+      "valueSha256": "3915231b2e2de38afe1c6f908770881d8c47300c14f4c4f7b118db8f2ba12973",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_14",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMTQ.json",
+      "bytes": 158133,
+      "sha256": "1852b09e33145020b153578bd2eacd855f13facfc0b0f056ab179693ed5410ba",
+      "valueSha256": "fc3089fce24413c62e33ba977d36586ee2281008799d783a406c62dd638413c1",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_15",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMTU.json",
+      "bytes": 297828,
+      "sha256": "782d94a3108a2a899a00277dc9a8fdab2122ad8b87fe10052b9d10f25e189d2e",
+      "valueSha256": "4fe7a37d11e79a9f21ff499519f3f534549ef8c81983149b62fb1daf1541b564",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_16",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMTY.json",
+      "bytes": 186267,
+      "sha256": "4992928c99fa32d2ea9d728557a927b481385e35c8f0a7243001d1b6a12f2de4",
+      "valueSha256": "4b55673af4ea5807cc52e31b13faae25005ef69552196d36d0dbdb7635f00f8e",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_17",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMTc.json",
+      "bytes": 81312,
+      "sha256": "088deb49d7d899f7c38ed780993adaa277a4df3ecb456f33bec356c0c7b01603",
+      "valueSha256": "0de04eec52f9256b8df493fbf1c552f5d432c5f585e7d2c966844f07502e3073",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_18",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMTg.json",
+      "bytes": 87370,
+      "sha256": "6aefa66de540089092317745aa1bc88340e7bf3027a9b232d7e2373e6d7eb9ba",
+      "valueSha256": "4f6618a9c0452551beca5fb6a363c7f02b059781ac61f0be10a105c8074c2a19",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_2",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMg.json",
+      "bytes": 140669,
+      "sha256": "07f407d3793926e195cca9a625788d175e8e6c595aff2800b501f7265d4bb4ec",
+      "valueSha256": "ec0ba642e5462af06a4fbca9f320c203accb0b3041a3a75767d7e2b82d359b99",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_3",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfMw.json",
+      "bytes": 200740,
+      "sha256": "f9095ada00b3d113b7e377d8e473b06519d18a77450a6317e3b9783a51fac59a",
+      "valueSha256": "2432ca39f82a5b20c90fbfb951833d07396bc1d96684268e7e2d4c2df699ec82",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_4",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfNA.json",
+      "bytes": 133366,
+      "sha256": "3e24005d90782f89621ac049e5cec8e4a6973a610767e3e8300dd3bc49f45a3c",
+      "valueSha256": "222d741d751151a69abfef674ec66caa40f343088e1c995e2fbc7ba957e66298",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_5",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfNQ.json",
+      "bytes": 141473,
+      "sha256": "fdf2a922c2ef942c393a653046c7a2acec2cbf9b2241920938e4f88a476d1307",
+      "valueSha256": "62a21c073ba9856e7a80bdf689bb2f580f6eb58759132898cacef2ab30940f31",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_6",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfNg.json",
+      "bytes": 200418,
+      "sha256": "92a278c92b225665eac32bccb3578a32be01f20ee6b5905f4405de1b7980c036",
+      "valueSha256": "e960aa4cd92e9a2adef7799f632196782766939611a07387137ed219f609d1ce",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_7",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfNw.json",
+      "bytes": 163901,
+      "sha256": "cebea710d32c2c4c11da2568ef2288291ee0ae38484172334024d9055080bb74",
+      "valueSha256": "b25e933dcf6118b4e5874604651feea24d2f31feefa4fa6d86cb5015ed8a2507",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_8",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfOA.json",
+      "bytes": 145520,
+      "sha256": "71a77d53d79876100dccfbacb0b9b3c74e62ff30c5b70ac8c17a23f396bef429",
+      "valueSha256": "17fda7f8e83268c747e88abbef4479d93b43f251cc2fc44c1f115f8eb8755dc1",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunk_9",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtfOQ.json",
+      "bytes": 139299,
+      "sha256": "e285983bf12c90fabeecee06e78de1ea0e047e7b5b82f70c5c9cd8870229e462",
+      "valueSha256": "0981e0fc6f9c696a333a578da8a3b2df6d8a6714caaa7d2d5f791f725f40f3f3",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_chunkcount",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfY2h1bmtjb3VudA.json",
+      "bytes": 46,
+      "sha256": "d2b1c8fb0164590d2cc3ed57306755f8269605c832be4c9f085e35c4838a5078",
+      "valueSha256": "49f65dc5d4333e3ed1ba4c9bbea03134a985509541efa8a4955542d50dea45f0",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:ff_icons",
+      "path": "data/kv/Y2Fyc2luZm86ZmZfaWNvbnM.json",
+      "bytes": 237830,
+      "sha256": "77b3c4dbc7c9b8770ccba33603fe0219f0b1aba39e1dfc8b769e7821956ee9f9",
+      "valueSha256": "a1ac60e95abf2756c661b2808482373448d6acc83e69b1c78c929996d3d363c4",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:log:log-1784196903739",
+      "path": "data/kv/Y2Fyc2luZm86bG9nOmxvZy0xNzg0MTk2OTAzNzM5.json",
+      "bytes": 2929190,
+      "sha256": "8661b38b251a6a83b9c2ea6d620bffb8c9a5f1552e71a9d452092031f81279d8",
+      "valueSha256": "05b45c689455ba014810469e2e28866e34a25d65ef5e0d892304c97d9c07de18",
+      "updatedAt": "2026-07-16T10:15:04.137+00:00"
+    },
+    {
+      "key": "carsinfo:log:log-1784196963522",
+      "path": "data/kv/Y2Fyc2luZm86bG9nOmxvZy0xNzg0MTk2OTYzNTIy.json",
+      "bytes": 1534,
+      "sha256": "775b474a1adbbc191d7ad105f53fdbeaaaaf1b3c58dab8f3a49f81a49d70ba47",
+      "valueSha256": "cfa4858e8c1366e22a40754d2a8719790f080d91fcb66ef057f06c7a08d92317",
+      "updatedAt": "2026-07-16T10:16:03.857+00:00"
+    },
+    {
+      "key": "carsinfo:log:log-1784196978375",
+      "path": "data/kv/Y2Fyc2luZm86bG9nOmxvZy0xNzg0MTk2OTc4Mzc1.json",
+      "bytes": 361,
+      "sha256": "fe4dca0854ce5d596f7e0031aca81cc2c1e2b21441d981923a0ca61f067d1de0",
+      "valueSha256": "f4859fc0dad74cdd6f122dde090c87b034c3542846ad8ac66b902aa857da2e72",
+      "updatedAt": "2026-07-16T10:16:18.541+00:00"
+    },
+    {
+      "key": "carsinfo:log:log-1791186873467",
+      "path": "data/kv/Y2Fyc2luZm86bG9nOmxvZy0xNzkxMTg2ODczNDY3.json",
+      "bytes": 1002,
+      "sha256": "2fc95a99a237470499aff544a101aaff03971bcb2c3bfaa51207ba10da149ff4",
+      "valueSha256": "649ab5b207a514bec37eebeef80f3c46475ec264d4e22d088b348d8f2d78ecbd",
+      "updatedAt": "2026-10-05T07:54:33.844+00:00"
+    },
+    {
+      "key": "carsinfo:log:log-1791186882467",
+      "path": "data/kv/Y2Fyc2luZm86bG9nOmxvZy0xNzkxMTg2ODgyNDY3.json",
+      "bytes": 1002,
+      "sha256": "f11f0d516984a53e7a5d9a4baee8501452cd538ed6878b4a5b26f55c33a9fc3a",
+      "valueSha256": "7e04bed00ed365ea0f0ebfc2439dcf65b3603dbee65338b7520f564d7754e85b",
+      "updatedAt": "2026-10-05T07:54:42.978+00:00"
+    },
+    {
+      "key": "carsinfo:log:log-1791186900687",
+      "path": "data/kv/Y2Fyc2luZm86bG9nOmxvZy0xNzkxMTg2OTAwNjg3.json",
+      "bytes": 997,
+      "sha256": "20185333885b964bbd1842a96f483d4db274aac7e098796b9b05d45104de7f3c",
+      "valueSha256": "a0154e4590fe1e6f88a9a6a6bc6ca9aa53c4386ffa0b95112122025d49b71867",
+      "updatedAt": "2026-10-05T07:55:01.309+00:00"
+    },
+    {
+      "key": "carsinfo:log:log-1791457575389",
+      "path": "data/kv/Y2Fyc2luZm86bG9nOmxvZy0xNzkxNDU3NTc1Mzg5.json",
+      "bytes": 1476,
+      "sha256": "edd858266e908340976cf25a3d5c0fb766b1fedba883b696f1350ab53046b2bd",
+      "valueSha256": "544c9d6d2fb61f571737923bf800d58ffcf85a59e78eeb08c0250478d28ac118",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "carsinfo:logs-index",
+      "path": "data/kv/Y2Fyc2luZm86bG9ncy1pbmRleA.json",
+      "bytes": 108,
+      "sha256": "908a3a3afd35bc0f1ec37a3620260b4f291d037a2f6ed8352c12f75b2e9d66c1",
+      "valueSha256": "33a359c5b1ed2748f4681adaaf40e1b167932022045a921df7c07ef931340cc0",
+      "updatedAt": "2026-10-08T11:06:15.553+00:00"
+    },
+    {
+      "key": "team-bhp:backups",
+      "path": "data/kv/dGVhbS1iaHA6YmFja3Vwcw.json",
+      "bytes": 261,
+      "sha256": "a3cf9d24e14902a69583227ea91c1311e9873c36302858b4abe7b2d92f165c96",
+      "valueSha256": "59305830ebaf6bc744225fe3f367c5b074f84324e50ce10c837c11ac0b44a446",
+      "updatedAt": "2026-12-02T10:55:39.826+00:00"
+    },
+    {
+      "key": "team-bhp:ff_chunk_0",
+      "path": "data/kv/dGVhbS1iaHA6ZmZfY2h1bmtfMA.json",
+      "bytes": 2537,
+      "sha256": "f001700d038c1241e62678fe75ecdf0e718b070cba1391929fed1a4dfdfce67a",
+      "valueSha256": "4a5b6b4339522d779bec0268d0648810581f477ff5055e6ac9519ecbaf5f7c46",
+      "updatedAt": "2026-12-02T10:55:39.826+00:00"
+    },
+    {
+      "key": "team-bhp:ff_chunkcount",
+      "path": "data/kv/dGVhbS1iaHA6ZmZfY2h1bmtjb3VudA.json",
+      "bytes": 45,
+      "sha256": "d197443f9264ac0c3e6ac293f6bbbb8b978e0d61587f57ebb2a8c80250502958",
+      "valueSha256": "391552c099c101b131feaf24c5795a6a15bc8ec82015424e0d2b4274a369a0bf",
+      "updatedAt": "2026-12-02T10:55:39.826+00:00"
+    },
+    {
+      "key": "team-bhp:ff_icons",
+      "path": "data/kv/dGVhbS1iaHA6ZmZfaWNvbnM.json",
+      "bytes": 410,
+      "sha256": "680a6de7f0aff116b57fbd874fddecc77ca4c518346c3d1db659c7dcb6a5ce22",
+      "valueSha256": "122b72f96d9b585bb952c0232e265c8242783186b9cdee25a39e0dfffb68c14d",
+      "updatedAt": "2026-12-02T10:55:39.826+00:00"
+    },
+    {
+      "key": "team-bhp:log:log-1796208939468",
+      "path": "data/kv/dGVhbS1iaHA6bG9nOmxvZy0xNzk2MjA4OTM5NDY4.json",
+      "bytes": 2649,
+      "sha256": "5f94b764d432fb8d9f57cdfbd7928a887eeb8b5af352a070c4c5cf6908f0a1d1",
+      "valueSha256": "3729fc7cc3885849239ddf41987555d85c009d2581af4cde4175fdac94756b29",
+      "updatedAt": "2026-12-02T10:55:39.826+00:00"
+    },
+    {
+      "key": "team-bhp:logs-index",
+      "path": "data/kv/dGVhbS1iaHA6bG9ncy1pbmRleA.json",
+      "bytes": 64,
+      "sha256": "dedb3806e67455b9cf3f52e3420a51e0814df90ad9d44d870577a67995c2e1a8",
+      "valueSha256": "635e8a1797204fcc70cddd35249c400db50eb7551e47f13f45947babaf77da14",
+      "updatedAt": "2026-12-02T10:55:39.826+00:00"
+    },
+    {
+      "key": "vehicleinfo:backups",
+      "path": "data/kv/dmVoaWNsZWluZm86YmFja3Vwcw.json",
+      "bytes": 15350795,
+      "sha256": "ca62837235ab95299787507fb6fd03462a417009b07e463f37465c8808f1bd07",
+      "valueSha256": "3efdd4df80709b176317926d8decef7c0b4eda35c8318dce8122d2552a141c31",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_0",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMA.json",
+      "bytes": 185822,
+      "sha256": "9f27fcb600e80eb181a9f4ee019da7d427f1ae8b50c38883ea6052197c0708d0",
+      "valueSha256": "b93364a9b22962cc823c786225a835ec9a98ad3bd5398e3b108d7581163ab4d0",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_1",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMQ.json",
+      "bytes": 191373,
+      "sha256": "00c49f384b326582ab4bdf3f300bdbd1ba029e7b3d9b7e6d6fb0a90066747cf7",
+      "valueSha256": "90be2a7fada0e3d145f16591dc194ae085cf2595a231408ad80d62459f11b313",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_10",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMTA.json",
+      "bytes": 150138,
+      "sha256": "cb75fe31944809fdaa2707fcc66df48e073ab35925ed2198ad9b07a7b0d53c9a",
+      "valueSha256": "88af23c1f5c4dbe5a7dfc068e6163f2a27391dd766e70cdff91331ca4c0e4539",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_11",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMTE.json",
+      "bytes": 157631,
+      "sha256": "373830b4615a9bd4c5890d3e8df98bd787c1c35c17058a9ca812404d572a4bdb",
+      "valueSha256": "49d2c19230e8d295bc45f366cbffd59111cae3c5ece7f27b13cefbc4be31cfc9",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_12",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMTI.json",
+      "bytes": 169421,
+      "sha256": "4648736db6c4029c950cea6387d02b247b125fd1dbe8fb6979ac8b1ae8cc02eb",
+      "valueSha256": "da3605186fd9dc513cc94821854af34a2da399c818a74f88ccbad5175782b9da",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_13",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMTM.json",
+      "bytes": 142203,
+      "sha256": "3b48a3ed4fe0837599f5c07489cc62371608d2ec9fafe3bfc06bb5b1928b817d",
+      "valueSha256": "1a8e8e078c74512d6907b0096e0eb744d0e376821b6d3fc2563b6b45e4285dbe",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_14",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMTQ.json",
+      "bytes": 158134,
+      "sha256": "a7050d231658c631dc559cd85e11e278d3c019c1c9c0f349bf363c2e5acd44a1",
+      "valueSha256": "b8ba9ac73a2295a78a68d88e4347ef5dcdb77a4815bc685b5a89fa619a6b1d76",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_15",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMTU.json",
+      "bytes": 297835,
+      "sha256": "3bbae3602fcb030a4490d429e6ed3b0860d17e3e038238ebe31289bac2d63dce",
+      "valueSha256": "29c5d2abaa0f0f6ebfb6893789afe7b14528a9dc39c47c29ed05dd4c9175f5a6",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_16",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMTY.json",
+      "bytes": 186270,
+      "sha256": "2ba3d9f3ea6cbd70425ce4349cfaf53f406c652e78572ea82f2668e2f832a51d",
+      "valueSha256": "ae766c38e6a9bfa7f5fcb91d31b92c6074911b862b3af9e902f1727872f7fcd2",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_17",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMTc.json",
+      "bytes": 81324,
+      "sha256": "7b018478730fba0d1f66b232f35d4c480cc03021b3718f73aee5428801d31a0d",
+      "valueSha256": "e3d8c7181052b68ea22986cb11e8ce343d578f5d9dd93f6a7a8da51e26720f49",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_18",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMTg.json",
+      "bytes": 87331,
+      "sha256": "bcb2b5f1e8f2cd96e80b0af580cdabfeaa33e800519300048446121bfc0f8003",
+      "valueSha256": "c6e6f735118ef5f72d332784aefe9cae515a211e7cfaa03f78f7e84e17eab1a4",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_2",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMg.json",
+      "bytes": 140671,
+      "sha256": "07d3d2b345086da776660cc4acbb9a217d7b6420d156942b57a6ee7dc2d4173a",
+      "valueSha256": "ed352f11f97bc1bad2ee1908fbeb1ff133fae98c97b9850690c1e47a6e3d6ac1",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_3",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfMw.json",
+      "bytes": 200746,
+      "sha256": "e9dfc2144286dbe8e92f2447daaae3192023db51ac98ea99310adb9d07a9c94a",
+      "valueSha256": "7b16e038b4f0f8e27bdfeccd7f63fb898066cf98e11411a41f7f2a2a95746044",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_4",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfNA.json",
+      "bytes": 133375,
+      "sha256": "3647e07aa726a7d5514b5c805ec27c01fde27c0df231286c790c0a4ce202618f",
+      "valueSha256": "f746c9806fbd3dba5e1b441bd1f62422813b9488f8c844504351f8ea8f824593",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_5",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfNQ.json",
+      "bytes": 141466,
+      "sha256": "f62de268139b3eb7bdb51676829a1a6917348bd23c4f791515be99b64b5c8f7f",
+      "valueSha256": "6031666c58cb015d8ee6c0353ac83e8fed5797a0686cee6e9fac7b40028f3a44",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_6",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfNg.json",
+      "bytes": 200419,
+      "sha256": "2974013894591fd67e18270138b06499c86b0add164aadbc83316334c47db5a8",
+      "valueSha256": "242a393dd81439f5bb7d2d0ed68b6287bfa083e30b9aec50a41570d3533b7db8",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_7",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfNw.json",
+      "bytes": 163905,
+      "sha256": "ac20ea84ec5d5cc3f6f51487b613e6658690dea3390bd09410e2f87774aeb686",
+      "valueSha256": "e948a366541ecda30436fe7a994c9635da5e6c358a27be44dfc21beb8aea2e0d",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_8",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfOA.json",
+      "bytes": 145519,
+      "sha256": "bc720fe085fcb74f4872c9dfef1d16f32a04b47fec401b9980aaf20100ab1955",
+      "valueSha256": "d6b59cdc94798ca4e7798da2e753046160f844312e8dca74dba9d0991171fafd",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunk_9",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtfOQ.json",
+      "bytes": 139306,
+      "sha256": "6c30df08c8e2c9035c1146d37a7413d0e104f1ffad97498b55e1f62bd4c46f60",
+      "valueSha256": "4b35db49353c3accb77ab0aa49e55b0b99b316a9a23f44b5b75376ea329a96f8",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_chunkcount",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfY2h1bmtjb3VudA.json",
+      "bytes": 49,
+      "sha256": "351d35cb4dcda941da6f83ee7a60a5d6905d9890081b696ffab997f43939ef5f",
+      "valueSha256": "49f65dc5d4333e3ed1ba4c9bbea03134a985509541efa8a4955542d50dea45f0",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:ff_icons",
+      "path": "data/kv/dmVoaWNsZWluZm86ZmZfaWNvbnM.json",
+      "bytes": 237786,
+      "sha256": "e60f41cf5ca172c73f737861afed79e89df6f5ce5d738b618e9a8c67c6b1d92b",
+      "valueSha256": "bed846a404ee41cae989885f66bd46d693a9e14618c180ba641a2e69961f343d",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:log:log-1784196860887",
+      "path": "data/kv/dmVoaWNsZWluZm86bG9nOmxvZy0xNzg0MTk2ODYwODg3.json",
+      "bytes": 2929227,
+      "sha256": "d248c0292ea220035b1510dc3bbb8a608bd7dd0133f8ea1d2d49693922a55211",
+      "valueSha256": "5382aeeb67ddfc8d3860a35a948d2cf682eedab9b5fc818ca342b3ab224341ad",
+      "updatedAt": "2026-07-16T10:14:21.19+00:00"
+    },
+    {
+      "key": "vehicleinfo:log:log-1791186965849",
+      "path": "data/kv/dmVoaWNsZWluZm86bG9nOmxvZy0xNzkxMTg2OTY1ODQ5.json",
+      "bytes": 1005,
+      "sha256": "e5a88475f35b3b1f86de26d8246f6ddcaf8bf381052e41ff95b1cf7400d312b3",
+      "valueSha256": "f6b111a02bd0ff7fe827859f72d6d11b50ba12f134bdbdf8e86cb5918961c9a3",
+      "updatedAt": "2026-10-05T07:56:06.267+00:00"
+    },
+    {
+      "key": "vehicleinfo:log:log-1791186975225",
+      "path": "data/kv/dmVoaWNsZWluZm86bG9nOmxvZy0xNzkxMTg2OTc1MjI1.json",
+      "bytes": 1005,
+      "sha256": "dc79ec26aeb1fa06e9d5dcb8463d81c2772e1b5d9e4b1314e6c722c29b0cfb85",
+      "valueSha256": "6608bac0712701f5c263dcbd6a210ccba6b3d28ec19ea5381f46d104fe9f3263",
+      "updatedAt": "2026-10-05T07:56:15.685+00:00"
+    },
+    {
+      "key": "vehicleinfo:log:log-1791186984158",
+      "path": "data/kv/dmVoaWNsZWluZm86bG9nOmxvZy0xNzkxMTg2OTg0MTU4.json",
+      "bytes": 1000,
+      "sha256": "daf51414795649a2fed7849dc06b5e0ae6bb99fb80a1a74e3e0d44693f0885b2",
+      "valueSha256": "c9eecf9f4d5ebab680f6792a530414151ffeaf82645c6ced8495fe62a5458651",
+      "updatedAt": "2026-10-05T07:56:24.676+00:00"
+    },
+    {
+      "key": "vehicleinfo:log:log-1791186990850",
+      "path": "data/kv/dmVoaWNsZWluZm86bG9nOmxvZy0xNzkxMTg2OTkwODUw.json",
+      "bytes": 1004,
+      "sha256": "8cd97fca4094401dc7a6238bae13326e6ff6d041393044055adfd85ed2904a1f",
+      "valueSha256": "2cff845db8b02aed34c5fd4ba05ac1fbba5c84027040e37d489d0135c0c37f16",
+      "updatedAt": "2026-10-05T07:56:33.485+00:00"
+    },
+    {
+      "key": "vehicleinfo:log:log-1791379706649",
+      "path": "data/kv/dmVoaWNsZWluZm86bG9nOmxvZy0xNzkxMzc5NzA2NjQ5.json",
+      "bytes": 1479,
+      "sha256": "73c90a36f6340f7b8bc28bbde0f09f3737dcb346cecd03ae9df3cda7cb8d2b03",
+      "valueSha256": "7cf3de647f27f43984bff75ae7d54cd2237c498a7f4e1bf181c48d7566a33ec2",
+      "updatedAt": "2026-10-07T13:28:26.872+00:00"
+    },
+    {
+      "key": "vehicleinfo:log:log-1791379719753",
+      "path": "data/kv/dmVoaWNsZWluZm86bG9nOmxvZy0xNzkxMzc5NzE5NzUz.json",
+      "bytes": 1455,
+      "sha256": "775a43cfbcae08b1b92ec8c6e7faf7e82d5e3d86f3d4e2a64adbdea103d9a35d",
+      "valueSha256": "cfeef203f3e4d7175a43d14e49ab61d767c1e4c5dfa0b5bdef3a37db015d1dac",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    },
+    {
+      "key": "vehicleinfo:logs-index",
+      "path": "data/kv/dmVoaWNsZWluZm86bG9ncy1pbmRleA.json",
+      "bytes": 111,
+      "sha256": "aada6ffedfb86face8ac7b4f64762564cf3f8017fed01e67cc602e12b4992830",
+      "valueSha256": "a87ae717dc0f92ca673ce60f481a145ceabb3af6aa3cd637dac6e00af80ad67d",
+      "updatedAt": "2026-10-07T13:28:40.055+00:00"
+    }
+  ]
+}
