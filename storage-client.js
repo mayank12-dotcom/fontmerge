@@ -93,10 +93,18 @@
 
   async function readMany(keys) {
     const missing = Array.from(new Set(keys)).filter(key => !cache.has(key));
-    // Backups can contain several complete libraries; keep independent large records in separate responses.
-    for (let offset = 0; offset < missing.length; offset += 4) {
-      const batch = missing.slice(offset, offset + 4);
-      const result = validStorageResult(await request('/api/storage', {operation: 'getMany', keys: batch}));
+    async function batchRead(batch) {
+      let result;
+      try {result = validStorageResult(await request('/api/storage', {operation: 'getMany', keys: batch}));}
+      catch (error) {
+        if (error.status === 413 && batch.length > 1) {
+          const middle = Math.ceil(batch.length / 2);
+          await batchRead(batch.slice(0, middle));
+          await batchRead(batch.slice(middle));
+          return;
+        }
+        throw error;
+      }
       for (const key of batch) {
         if (!Object.prototype.hasOwnProperty.call(result.versions, key) ||
             (result.versions[key] !== null && !/^[a-f0-9]{40}$/.test(result.versions[key])) ||
@@ -106,8 +114,9 @@
         }
       }
       remember(result);
-      for (const key of batch) if (!Object.prototype.hasOwnProperty.call(result.values || {}, key)) cache.set(key, undefined);
+      for (const key of batch) if (!Object.prototype.hasOwnProperty.call(result.values, key)) cache.set(key, undefined);
     }
+    for (let offset = 0; offset < missing.length; offset += 32) await batchRead(missing.slice(offset, offset + 32));
     return Object.fromEntries(keys.filter(key => cache.get(key) !== undefined).map(key => [key, cache.get(key)]));
   }
 
@@ -161,6 +170,7 @@
       return {key, deleted: true};
     },
     async list() {const result = await enqueue(() => request('/api/storage', {operation: 'list'})); if (!Array.isArray(result.keys)) throw new Error('The server returned an invalid key list.'); return result;},
+    invalidate(key) {return enqueue(() => {cache.delete(key); versions.delete(key);});},
     clearCache() {cache.clear(); versions.clear(); writeFailure = null; document.getElementById('storage-failure')?.remove();}
   };
 })();

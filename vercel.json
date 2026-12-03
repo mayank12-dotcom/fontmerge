@@ -26,5 +26,6 @@
     }
   ],
   "buildCommand": "node scripts/build.cjs",
-  "outputDirectory": "public"
+  "outputDirectory": "public",
+  "ignoreCommand": "node scripts/ignore-build.cjs"
 }

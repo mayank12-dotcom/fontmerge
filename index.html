@@ -6386,7 +6386,7 @@
                         newCount = chunks.length; // Snapshot chunkcount BEFORE writing — to detect if someone else saved concurrently
                         countBeforeWrite = null;
                         _context48.p = 1;
-                        delete _cache[ck("ff_chunkcount")];
+                        window.storage.invalidate(ck("ff_chunkcount"));
                         Object.keys(_sessionCache)
                           .filter(function (k) {
                             return k === ck("ff_chunkcount");
@@ -15245,6 +15245,8 @@
         // Load persisted state — ONE GitHub storage round trip via getMany
         useEffect(
           function () {
+            var cancelled = false;
+            var loadingCompany = activeCompany;
             setFetching(true);
             _asyncToGenerator(
               /*#__PURE__*/ _regenerator().m(function _callee9() {
@@ -15288,6 +15290,7 @@
                           _context9.n = 1;
                           return window.storage.getMany(metaKeys);
                         case 1:
+                          if (cancelled || getActiveCompany() !== loadingCompany) return _context9.a(2);
                           meta = _context9.v;
                           parse = function parse(v) {
                             if (!v) return null;
@@ -15330,6 +15333,7 @@
                           _context9.n = 2;
                           return window.storage.getMany(dataKeys);
                         case 2:
+                          if (cancelled || getActiveCompany() !== loadingCompany) return _context9.a(2);
                           data = _context9.v;
                           // warm session cache
                           chunkKeys.forEach(function (k) {
@@ -15436,7 +15440,7 @@
                           _t5 = _context9.v;
                           console.error("[FontMerge] Load error:", _t5);
                         case 6:
-                          setFetching(false);
+                          if (!cancelled) setFetching(false);
                         case 7:
                           return _context9.a(2);
                       }
@@ -15447,6 +15451,7 @@
                 );
               }),
             )();
+            return function () {cancelled = true;};
           },
           [activeCompany],
         );
@@ -15473,7 +15478,7 @@
                           Object.keys(_sessionCache).forEach(function (k) {
                             return delete _sessionCache[k];
                           });
-                          delete _cache[ck("ff_chunkcount")];
+                          window.storage.invalidate(ck("ff_chunkcount"));
                           _context0.n = 2;
                           return loadFromStorage(ck("ff_chunkcount"));
                         case 2:
@@ -15572,7 +15577,7 @@
                           Object.keys(_sessionCache).forEach(function (k) {
                             return delete _sessionCache[k];
                           });
-                          delete _cache[ck("ff_chunkcount")];
+                          window.storage.invalidate(ck("ff_chunkcount"));
                           _context1.n = 1;
                           return loadFromStorage(ck("ff_chunkcount"));
                         case 1:
